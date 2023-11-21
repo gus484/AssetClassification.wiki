@@ -20,3 +20,12 @@ Example:
     ]
   }}
 `
+
+## Steps to add a translation
+* necessary files to translate
+  * create new directory under mappings\translations\xx => language code
+  * xx_region_names.json => translated region names (report)
+  * xx_translation.json => translations for the generated report and GUI
+* needed program code changes
+  * add language to list (main.py)
+  * add language to parse_args check (ac.py)
